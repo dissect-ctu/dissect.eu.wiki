@@ -13,6 +13,6 @@ Please follow the structure of `members.yml` file.
 
 To add your avatar, store your `<avatar_filename>.jpg` into `/assets/images/avatars` folder and add the following line to your section in `members.yml` file.
 ```
-avatar: <avatar_filename> # without .jpg
+avatar: <avatar_filename>.jpg
 ```
 Then notify @acsjakub or @tstdin to perform the merge to master branch.
